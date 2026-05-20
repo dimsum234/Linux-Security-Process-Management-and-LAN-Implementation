@@ -39,3 +39,9 @@ This project covers three main areas:
 - `Linux-Security-Process-Management-and-LAN-Implementation.pdf` – Full project report including screenshots and explanations.
 - `Network Topology Design.pkt` – Cisco Packet Tracer file showing the LAN topology design.
 - `LAN Implementation Output.pkt` – Cisco Packet Tracer file showing the final configured LAN implementation.
+
+---
+# Author 
+
+**Redeem Gozo** <br>
+Computer Science Student - University of Reading  <br>

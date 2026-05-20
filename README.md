@@ -34,3 +34,8 @@ This project covers three main areas:
 - DNS and HTTP server setup
 - Technical documentation and troubleshooting
 
+## Project Files
+
+- `Linux-Security-Process-Management-and-LAN-Implementation.pdf` – Full project report including screenshots and explanations.
+- `Network Topology Design.pkt` – Cisco Packet Tracer file showing the LAN topology design.
+- `LAN Implementation Output.pkt` – Cisco Packet Tracer file showing the final configured LAN implementation.
